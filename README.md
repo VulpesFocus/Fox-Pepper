@@ -7,7 +7,7 @@ Eine moderne Rezept-Such-App, die echte Daten von der [TheMealDB API](https://ww
 ## ✨ Features
 
 - **Live-Suche:** Rezepte nach Namen suchen (per Klick oder Enter-Taste).
-- **Ergebnis-Galerie:** Schicke Karten im responsiven 3-Spalten-Grid (3 → 2 → 1 Spalte).
+- **Ergebnis-Galerie:** Schicke Karten im responsiven 3-Spalten-Grid (3 → 2 → 1 Spalte) ja nach Geräte.
 - **Detail-Modal:** Klick auf „show more" öffnet ein Popup mit Bild, Zutaten (inkl. Mengen) und Zubereitung.
 - **Modernes Design:** Erdige Farben, abgerundete Karten und schicke Hover-Effekte.
 
