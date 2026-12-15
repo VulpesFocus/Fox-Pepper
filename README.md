@@ -2,7 +2,7 @@
 
 Eine moderne Rezept-Such-App, die echte Daten von der [TheMealDB API](https://www.themealdb.com/) lädt. Gebaut mit Vanilla HTML, CSS und JavaScript – ganz ohne Frameworks.
 
-
+![Fox & Pepper Screenshot](image.png)
 
 ## ✨ Features
 
